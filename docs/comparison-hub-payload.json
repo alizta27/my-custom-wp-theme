@@ -1,0 +1,176 @@
+{
+  "_instructions": "POST this payload to https://growreach.app/wp-json/wp/v2/pages/{hub_page_id} with the Authorization header below. Replace {hub_page_id} with your Comparison Hub page ID (e.g. 1074).",
+  "_auth": "Authorization: Basic b2RlOm1FbGMgY3JjNyBNclZNIExkTUUga0h1WCBSSHll",
+  "_endpoint": "POST /wp-json/wp/v2/pages/{hub_page_id}",
+  "acf": {
+    "hub_hero_badge": "Compare and Switch",
+    "hub_hero_title": "GrowReach vs The Alternatives",
+    "hub_hero_subtitle": "See exactly why top LinkedIn creators, agencies, and sales teams are switching to GrowReach. We've broken down how we compare against the industry's biggest names.",
+    "hub_trust_1": "Enterprise-Grade Safety",
+    "hub_trust_2": "100% Cloud-Based",
+    "hub_trust_3": "24/7 Live Support",
+    "hub_trust_4": "Setup in 5 Minutes",
+    "hub_comparisons": [
+      {
+        "page_id": 909,
+        "competitor_name": "Lempod",
+        "competitor_price": "$59/mo",
+        "description": "Lempod is a LinkedIn automation tool focused on viral post engagement and pods. It has a smaller feature set and limited analytics compared to GrowReach.",
+        "variant": "blue",
+        "win_message": "GrowReach delivers 2x more features at half the price with full AI automation.",
+        "features": [
+          {
+            "growreach_feature": "AI Comment Automation",
+            "competitor_feature": "Basic pod engagement only",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Creator & Keyword Targeting",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Post Boosting & Analytics",
+            "competitor_feature": "Limited reporting",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "24/7 Live Support",
+            "competitor_feature": "Email only",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Content Scheduling",
+            "competitor_feature": "Available",
+            "status": "neutral"
+          }
+        ]
+      },
+      {
+        "page_id": 904,
+        "competitor_name": "Linkbost",
+        "competitor_price": "$49/mo",
+        "description": "Linkbost is a link-in-bio and social automation tool. It lacks deep LinkedIn engagement features and AI automation that GrowReach provides.",
+        "variant": "purple",
+        "win_message": "GrowReach combines outreach, commenting, and automation — no tool-switching needed.",
+        "features": [
+          {
+            "growreach_feature": "AI Comment Automation",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Post Boosting & Engagement",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Creator & Keyword Targeting",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Cloud-Based (No Download)",
+            "competitor_feature": "Requires desktop app",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Link-in-Bio Tool",
+            "competitor_feature": "Available",
+            "status": "neutral"
+          }
+        ]
+      },
+      {
+        "page_id": 890,
+        "competitor_name": "Podawaa",
+        "competitor_price": "$69/mo",
+        "description": "Podawaa focuses on LinkedIn pod communities and group engagement. It has a niche feature set and less flexibility compared to GrowReach's full platform.",
+        "variant": "green",
+        "win_message": "GrowReach covers pod-style engagement and so much more — all in one dashboard.",
+        "features": [
+          {
+            "growreach_feature": "AI Comment Automation",
+            "competitor_feature": "Manual pod engagement only",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Post Boosting & Analytics",
+            "competitor_feature": "Basic reactions",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Creator & Keyword Targeting",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Detection Avoidance",
+            "competitor_feature": "Moderate protection",
+            "status": "neutral"
+          },
+          {
+            "growreach_feature": "24/7 Live Support",
+            "competitor_feature": "Community support only",
+            "status": "win"
+          }
+        ]
+      },
+      {
+        "page_id": 902,
+        "competitor_name": "Waalaxy",
+        "competitor_price": "$79/mo",
+        "description": "Waalaxy is a popular French LinkedIn and email outreach tool. Strong on cold email sequences but lacks AI-powered commenting and inbound engagement features.",
+        "variant": "blue",
+        "win_message": "GrowReach covers LinkedIn + email outreach with AI features Waalaxy doesn't offer — at a lower price.",
+        "features": [
+          {
+            "growreach_feature": "AI Comment Automation",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Post Boosting & Engagement",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Creator & Keyword Targeting",
+            "competitor_feature": "Not available",
+            "status": "win"
+          },
+          {
+            "growreach_feature": "Email + LinkedIn Sequences",
+            "competitor_feature": "Available",
+            "status": "neutral"
+          },
+          {
+            "growreach_feature": "24/7 Live Support",
+            "competitor_feature": "Business hours only",
+            "status": "win"
+          }
+        ]
+      }
+    ],
+    "hub_cta_title": "Stop Paying More for Less",
+    "hub_cta_subtitle": "Join thousands of LinkedIn creators and sales teams who switched to GrowReach and never looked back.",
+    "hub_cta_button_text": "Start Free Trial",
+    "hub_cta_button_url": "https://dashboard.growreach.app",
+    "hub_cta_disclaimer": "No credit card required · Cancel anytime · 15-day free trial"
+  },
+  "_acf_changed_fields": [
+    "hub_hero_badge",
+    "hub_hero_title",
+    "hub_hero_subtitle",
+    "hub_trust_1",
+    "hub_trust_2",
+    "hub_trust_3",
+    "hub_trust_4",
+    "hub_comparisons",
+    "hub_cta_title",
+    "hub_cta_subtitle",
+    "hub_cta_button_text",
+    "hub_cta_button_url",
+    "hub_cta_disclaimer"
+  ]
+}

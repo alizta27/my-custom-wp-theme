@@ -1,0 +1,127 @@
+/* Comparison with Price Component Styles */
+
+.comparison-value {
+    padding-bottom: 60px;
+}
+
+.comparison-value .features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+
+    @media (max-width: 768px) {
+        gap: 16px;
+    }
+}
+
+.comparison-value .feature-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    box-shadow: var(--shadow-float);
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+
+    @media (max-width: 768px) {
+        padding: 24px;
+    }
+}
+
+/* Custom Card Variants */
+.comparison-value .feature-card.card-accent {
+    background: var(--accent-primary);
+    border: 2px solid var(--accent-primary);
+    box-shadow: var(--shadow-glow);
+    position: relative;
+}
+
+.comparison-value .feature-card.card-outline {
+    background: white;
+    border: 2px solid var(--accent-primary);
+    box-shadow: var(--shadow-glow);
+    position: relative;
+}
+
+.comparison-value .feature-card.card-accent h3,
+.comparison-value .feature-card.card-accent .comp-list-item,
+.comparison-value .feature-card.card-accent .price-main,
+.comparison-value .feature-card.card-accent .price-subtext {
+    color: white;
+}
+
+.feature-card h3 {
+    font-size: 1.25rem;
+
+    @media (max-width: 768px) {
+        font-size: 18px;
+    }
+}
+
+.comp-list-item {
+    @media (max-width: 768px) {
+        font-size: 13px;
+    }
+}
+
+.comparison-value .card-recommended-badge {
+    display: inline-block;
+    align-self: flex-start; /* Prevent stretching in flex container */
+    margin-bottom: 20px;
+    background: white;
+    color: var(--accent-primary);
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    z-index: 2;
+}
+
+@media (min-width: 769px) {
+    .comparison-value .card-recommended-badge {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        margin-bottom: 0;
+    }
+}
+
+.comparison-value .price-display {
+    margin-top: auto;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-subtle);
+}
+
+/* Ensure a minimum gap above the price section */
+.comparison-value .comp-list {
+    margin-bottom: 32px;
+}
+
+.comparison-value .feature-card.card-accent .price-display {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+.comparison-value .price-main {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    display: block;
+}
+
+.comparison-value .price-subtext {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+
+    @media (max-width: 768px) {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .comparison-value .features-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,168 @@
+{
+  "title": "Auto-Commenting",
+  "status": "publish",
+  "slug": "auto-commenting",
+  "template": "page-features.php",
+  "page_category": [9],
+  "acf": {
+    "feat_hero_title": "AI Comments on LinkedIn — In Your Voice. While You Sleep.",
+    "feat_hero_desc": "GrowReach reads every post, writes a smart, natural reply in your voice, and posts comments on the conversations your future customers are already in. You show up in the right threads, and leads start coming to you. No spam. No bans. No sounding like a robot.",
+    "feat_hero_benefits": [
+      { "benefit_text": "Comments get 15X more reach than likes on LinkedIn" },
+      { "benefit_text": "Sound like you — not a bot" },
+      { "benefit_text": "10–20 real leads per month on autopilot" }
+    ],
+    "feat_hero_btn_text": "Try It Free",
+    "feat_hero_btn_link": "https://growreach.com/login",
+    "feat_hero_media_type": "image",
+    "feat_hero_hero_image": 1067,
+    "feat_capabilities_list": [
+      {
+        "feat_cap_heading": "Comment Where It Counts",
+        "feat_cap_desc": "GrowReach only comments on posts where your future customers hang out — not random posts. We target the right conversations based on your ideal customer profile, so every comment puts your name in front of the people who matter most.",
+        "feat_cap_image": 1071,
+        "feat_cap_layout": "layout-text-left"
+      },
+      {
+        "feat_cap_heading": "Smart AI Comments That Sound Like You",
+        "feat_cap_desc": "Comments that make you look like the expert you are — not generic copy-paste. GrowReach reads each post and writes a thoughtful, context-aware reply that matches your voice, style, and expertise. People start recognizing your name.",
+        "feat_cap_image": 1069,
+        "feat_cap_layout": "layout-text-right"
+      },
+      {
+        "feat_cap_heading": "Always Showing Up — Without the Grind",
+        "feat_cap_desc": "Stay visible on LinkedIn without spending 2+ hours a day scrolling. GrowReach keeps you consistently present in the conversations your buyers are having. The more you show up, the more leads come to you.",
+        "feat_cap_image": 1068,
+        "feat_cap_layout": "layout-text-left"
+      },
+      {
+        "feat_cap_heading": "Track What's Working and Double Down",
+        "feat_cap_desc": "See exactly which comments and keywords bring the most profile views and inbound messages. GrowReach gives you clear analytics so you can stop guessing and focus your energy where it drives the most leads.",
+        "feat_cap_image": 1070,
+        "feat_cap_layout": "layout-text-right"
+      }
+    ],
+    "feat_show_comparison": true,
+    "feat_comp_engage_heading": "AI Commenting vs. Old-School Bots",
+    "feat_comp_engage_subheading": "Not all automation is created equal. Here's the difference between generic bots that get you ignored — and GrowReach AI that gets you leads.",
+    "feat_comp_engage_1_title": "Old-School Bots...",
+    "feat_comp_engage_1_features": [
+      { "status": "neg", "text": "Generic comments that look like spam" },
+      { "status": "neg", "text": "Random posts with no strategic targeting" },
+      { "status": "neg", "text": "Makes you look bad, not credible" },
+      { "status": "neg", "text": "Lots of activity, zero real leads" },
+      { "status": "neg", "text": "High risk of LinkedIn account restrictions" }
+    ],
+    "feat_comp_engage_2_title": "With GrowReach...",
+    "feat_comp_engage_2_features": [
+      { "status": "pos", "text": "AI comments that sound like you wrote them" },
+      { "status": "pos", "text": "Show up where your ideal customers are talking" },
+      { "status": "pos", "text": "Build trust by showing up consistently" },
+      { "status": "pos", "text": "Get 10–20 real inbound leads every month" },
+      { "status": "pos", "text": "100% safe — zero accounts banned across 1,000+ users" }
+    ],
+    "feat_comp_engage_banner_text": "GrowReach users save 8+ hours per week while generating more leads than ever before.",
+    "feat_show_results_stats": true,
+    "feat_results_stats_heading": "Real Results, Not Just Numbers That Look Good",
+    "feat_results_stats_subheading": "Here's what GrowReach users consistently see after switching from manual commenting or old-school bots.",
+    "feat_results_stats_items": [
+      {
+        "title": "10–20 Real Leads/Month",
+        "desc": "People who reach out to you first — not cold outreach, not spray-and-pray.",
+        "icon": "🎯"
+      },
+      {
+        "title": "8+ Hours Saved/Week",
+        "desc": "30 minutes per week vs. 2+ hours daily scrolling LinkedIn manually.",
+        "icon": "⏱️"
+      },
+      {
+        "title": "15X More Reach",
+        "desc": "Comments get far more reach than likes on LinkedIn. Show up in comments = get seen.",
+        "icon": "📈"
+      },
+      {
+        "title": "8–9X Better Close Rate",
+        "desc": "Inbound leads who find you through commenting close 8X better than cold outreach.",
+        "icon": "💼"
+      }
+    ],
+    "feat_show_keyword_examples": true,
+    "feat_keyword_examples_heading": "See Auto-Commenting in Action",
+    "feat_keyword_examples_subheading": "Here's how GrowReach users are using AI commenting to get noticed by the right people and turn LinkedIn visibility into real leads.",
+    "feat_keyword_examples_items": [
+      {
+        "title": "SaaS Founder",
+        "keywords": "#SaaSgrowth #productledgrowth #B2Bsales",
+        "roles": "VP Sales, Head of Growth, CRO",
+        "result": "Commented on 20 SaaS leadership posts per week. GrowReach maintained a consistent, credible voice. 14 inbound DMs from qualified buyers in 30 days.",
+        "theme": "blue"
+      },
+      {
+        "title": "Executive Coach",
+        "keywords": "#leadership #executivecoaching #careergrowth",
+        "roles": "CEO, VP, Senior Director",
+        "result": "AI commented on leadership posts daily in their tone. Built authority in 3 weeks. Booked 6 new coaching discovery calls — all inbound.",
+        "theme": "purple"
+      },
+      {
+        "title": "Marketing Agency",
+        "keywords": "#demandgeneration #B2Bmarketing #contentmarketing",
+        "roles": "CMO, Marketing Director, Head of Brand",
+        "result": "Consistent AI presence on high-engagement marketing posts. Profile views grew 220% in a month. Closed 2 new retainer clients worth $8K/mo.",
+        "theme": "green"
+      },
+      {
+        "title": "Recruiter / HR Tech",
+        "keywords": "#talentacquisition #futureofwork #hiring",
+        "roles": "CHRO, Talent Director, People Ops Lead",
+        "result": "Commented on top HR thought leaders' posts 5x/day. 9 enterprise demo requests in 6 weeks — all came inbound from LinkedIn.",
+        "theme": "orange"
+      }
+    ],
+    "feat_show_roles": true,
+    "feat_roles_heading": "Who Gets the Most from AI Commenting?",
+    "feat_roles_subheading": "GrowReach Auto-Commenting works for anyone who wants to build authority and generate inbound leads on LinkedIn. Here are the profiles that see the biggest results.",
+    "feat_roles_items": [
+      { "content": "B2B Founders & Entrepreneurs" },
+      { "content": "Sales Leaders & Coaches" },
+      { "content": "Marketing Consultants & Agencies" },
+      { "content": "Recruiters & HR Tech Companies" },
+      { "content": "Executive & Business Coaches" },
+      { "content": "SaaS Companies & Startups" },
+      { "content": "Financial Advisors & Wealth Managers" },
+      { "content": "Thought Leaders & Personal Brands" },
+      { "content": "Professional Services (Law, Accounting, etc.)" }
+    ],
+    "feat_roles_footer_text": "If your buyers are on LinkedIn and you want them coming to you, GrowReach Auto-Commenting is your unfair advantage.",
+    "feat_show_target": false,
+    "feat_faq_heading": "Common Questions About AI Commenting",
+    "feat_faq_items": [
+      {
+        "feat_faq_question": "How does the AI commenting work?",
+        "feat_faq_answer": "GrowReach's AI reads each post and writes a comment that fits the conversation. You set your voice, topics, and the type of people you want to reach — the AI writes comments that sound like you, not like spam. Comments go out at a natural pace, like a real person would."
+      },
+      {
+        "feat_faq_question": "Will this get my LinkedIn account banned?",
+        "feat_faq_answer": "No. GrowReach uses safe activity that LinkedIn is totally fine with. We comment at a natural pace with human-like timing, and focus on quality over quantity. Zero accounts have been banned across 1,000+ active users."
+      },
+      {
+        "feat_faq_question": "Can I control what the AI says?",
+        "feat_faq_answer": "Yes! You set your commenting style, tone, topics, and talking points. The AI matches your personality and expertise. You can review comments before they go out, or let them post automatically based on your settings."
+      },
+      {
+        "feat_faq_question": "How many leads can I get from this?",
+        "feat_faq_answer": "Most users see 10–20 real leads per month from smart commenting. Comments get 15X more reach than likes, so showing up consistently in front of the right people builds trust — and people reach out when they're ready to buy."
+      },
+      {
+        "feat_faq_question": "How much time will this save me?",
+        "feat_faq_answer": "Users save 8+ hours per week. Instead of scrolling LinkedIn for 2+ hours a day, you spend about 30 minutes a week setting things up and checking results. Your visibility grows on autopilot while you focus on your actual work."
+      },
+      {
+        "feat_faq_question": "Can I try it before paying?",
+        "feat_faq_answer": "Yes! GrowReach includes a free trial so you can test everything out. No long-term contracts either — cancel anytime."
+      }
+    ],
+    "feat_show_clone_button": true
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "title": "Keyword Targeting",
+  "status": "publish",
+  "slug": "keyword-targeting",
+  "template": "page-features.php",
+  "page_category": [9],
+  "acf": {
+    "feat_hero_title": "Find the Right LinkedIn Conversations. Comment. Get Leads.",
+    "feat_hero_desc": "GrowReach delivers true AI-based keyword targeting on LinkedIn — find posts containing your keywords AND filter by author role (CEO, CTO, Head of Sales). Our AI knows exactly who to engage with to attract qualified inbound leads — not just random conversations.",
+    "feat_hero_benefits": [
+      { "benefit_text": "Target keywords + author roles simultaneously" },
+      { "benefit_text": "Only engage with decision-makers who can buy" },
+      { "benefit_text": "50 strategic engagements per day, per keyword" }
+    ],
+    "feat_hero_btn_text": "Start Keyword Targeting",
+    "feat_hero_btn_link": "https://growreach.com/login",
+    "feat_hero_media_type": "image",
+    "feat_hero_hero_image": 1076,
+    "feat_capabilities_list": [
+      {
+        "feat_cap_heading": "Set Keywords + Author Role Filters — In One Step",
+        "feat_cap_desc": "Don't just find posts with your keywords — find posts written by the people who can actually buy from you. Add keywords like 'SaaS growth' or 'B2B pipeline', then layer on role filters like CEO, CTO, or VP Sales. GrowReach instantly shows you exactly how many matching posts exist across LinkedIn.",
+        "feat_cap_image": 1074,
+        "feat_cap_layout": "layout-text-left"
+      },
+      {
+        "feat_cap_heading": "See Only Decision-Maker Posts — Sorted by Seniority",
+        "feat_cap_desc": "GrowReach surfaces posts by your exact ICP — not random users, job seekers, or students. Every post in your queue is written by a senior decision-maker discussing topics relevant to your business. Each post comes with a relevance score so you know exactly which conversations to prioritize.",
+        "feat_cap_image": 1075,
+        "feat_cap_layout": "layout-text-right"
+      },
+      {
+        "feat_cap_heading": "AI Comments That Add Real Value — In Your Voice",
+        "feat_cap_desc": "For every matched post, GrowReach generates a thoughtful, context-aware comment that sounds like you wrote it. Not generic. Not robotic. A real insight that positions you as an expert in front of your ideal buyer — every single time. You can review, edit, or let it post automatically.",
+        "feat_cap_image": 1077,
+        "feat_cap_layout": "layout-text-left"
+      },
+      {
+        "feat_cap_heading": "Track Which Keywords Drive the Most Leads",
+        "feat_cap_desc": "See exactly which keyword + role combinations are generating the most profile views and inbound messages. GrowReach analytics tell you where to double down and where to cut. Build a targeting strategy that gets smarter over time — and compounds into a consistent lead stream.",
+        "feat_cap_image": 1078,
+        "feat_cap_layout": "layout-text-right"
+      }
+    ],
+    "feat_show_comparison": true,
+    "feat_comp_engage_heading": "Basic Keyword Search vs. GrowReach Role Intelligence",
+    "feat_comp_engage_subheading": "Most LinkedIn tools do basic keyword matching — they find any post with your keyword. GrowReach goes further by combining keywords with author seniority, making every engagement count.",
+    "feat_comp_engage_1_title": "Basic Keyword Targeting (Others)...",
+    "feat_comp_engage_1_features": [
+      { "status": "neg", "text": "Engages with interns, job seekers, and random commenters" },
+      { "status": "neg", "text": "Can't distinguish a CTO from a college student" },
+      { "status": "neg", "text": "50 comments/day to people who will never become customers" },
+      { "status": "neg", "text": "No role or seniority filtering" },
+      { "status": "neg", "text": "Low ROI, high wasted effort" }
+    ],
+    "feat_comp_engage_2_title": "With GrowReach...",
+    "feat_comp_engage_2_features": [
+      { "status": "pos", "text": "AI understands job titles and seniority automatically" },
+      { "status": "pos", "text": "Engage only with CEOs, CTOs, VPs, and Heads-of" },
+      { "status": "pos", "text": "Every comment targets a potential buyer with budget" },
+      { "status": "pos", "text": "Filter by 'Head of Marketing at SaaS companies' precisely" },
+      { "status": "pos", "text": "Higher conversion because you're visible to decision-makers" }
+    ],
+    "feat_comp_engage_banner_text": "GrowReach users report 2–3x higher lead quality by combining keyword + role targeting.",
+    "feat_show_results_stats": true,
+    "feat_results_stats_heading": "Keyword Targeting That Actually Delivers",
+    "feat_results_stats_subheading": "Real results from GrowReach users who turned keyword engagement into a steady stream of inbound leads from decision-makers.",
+    "feat_results_stats_items": [
+      {
+        "title": "50 Engagements/Day",
+        "desc": "Up to 50 AI comments per keyword daily — each one targeting your ideal customer profile.",
+        "icon": "🎯"
+      },
+      {
+        "title": "2–3x Higher Lead Quality",
+        "desc": "Role-based filtering means you're talking to buyers, not bystanders. Every comment counts.",
+        "icon": "📈"
+      },
+      {
+        "title": "First Results in 1 Week",
+        "desc": "Most users see increased profile views within the first week of running keyword targeting.",
+        "icon": "⚡"
+      },
+      {
+        "title": "100% LinkedIn-Safe",
+        "desc": "Natural pacing, human-like behavior, platform-compliant. Zero accounts banned across 1,000+ users.",
+        "icon": "🛡️"
+      }
+    ],
+    "feat_show_keyword_examples": true,
+    "feat_keyword_examples_heading": "See Keyword Targeting in Action",
+    "feat_keyword_examples_subheading": "Here's how GrowReach users combine keywords and role filters to reach the exact decision-makers they want to sell to.",
+    "feat_keyword_examples_items": [
+      {
+        "title": "Cybersecurity Vendor",
+        "keywords": "#CISO #ransomware #zerotrust",
+        "roles": "CISO, CTO, Head of Security",
+        "result": "Combined 'zero trust' keyword with CISO role filter. GrowReach commented on 50 security leader posts daily. 11 inbound security team conversations in 3 weeks.",
+        "theme": "blue"
+      },
+      {
+        "title": "B2B SaaS Analytics",
+        "keywords": "#CMO #attribution #contentmarketing",
+        "roles": "CMO, VP Marketing, Head of Demand Gen",
+        "result": "Targeted CMOs discussing attribution challenges. AI comments positioned expertise perfectly. 8 demo requests from marketing leaders in first month.",
+        "theme": "purple"
+      },
+      {
+        "title": "Executive Coach",
+        "keywords": "#Founder #scaling #hiring",
+        "roles": "Founder, CEO, Co-Founder",
+        "result": "Showed up in founder conversations about scaling teams. Authority-building comments led to 6 new coaching clients — all inbound, no cold outreach.",
+        "theme": "green"
+      },
+      {
+        "title": "HR Tech Vendor",
+        "keywords": "#talentacquisition #employeeexperience #CHROstrategy",
+        "roles": "CHRO, VP People, Head of Talent",
+        "result": "Targeted HR leaders discussing talent challenges. Consistent presence over 4 weeks. 9 enterprise pilot requests, all from VP-level and above.",
+        "theme": "orange"
+      }
+    ],
+    "feat_show_roles": true,
+    "feat_roles_heading": "Which Roles Can You Target with GrowReach?",
+    "feat_roles_subheading": "GrowReach's AI automatically recognizes and categorizes all senior LinkedIn titles — so you can filter your keyword targeting with precision.",
+    "feat_roles_items": [
+      { "content": "CEO, COO, CFO, CTO, CMO, CRO, CISO, CPO" },
+      { "content": "VP of [Sales / Marketing / Engineering / Product]" },
+      { "content": "Head of [Revenue / Growth / Security / Operations]" },
+      { "content": "Director of [Strategy / Demand Gen / GTM]" },
+      { "content": "President, Managing Director, Partner" },
+      { "content": "Founder, Co-Founder, Owner" }
+    ],
+    "feat_roles_footer_text": "If your buyers hold senior titles on LinkedIn, GrowReach makes sure every keyword comment lands in front of them.",
+    "feat_show_target": false,
+    "feat_faq_heading": "Common Questions About Keyword Targeting",
+    "feat_faq_items": [
+      {
+        "feat_faq_question": "What is keyword targeting for LinkedIn?",
+        "feat_faq_answer": "Keyword targeting finds LinkedIn posts containing specific terms relevant to your business. GrowReach goes further by combining keywords with author role intelligence — target 'SaaS growth' posts but only by CEOs and CTOs, not random users. This ensures every engagement reaches decision-makers who can buy."
+      },
+      {
+        "feat_faq_question": "How does author role targeting work with keywords?",
+        "feat_faq_answer": "GrowReach's AI understands job titles and seniority. Set keywords like 'cybersecurity' plus role filters like 'CISO, CTO, Head of Security'. The system only engages with posts by those exact roles — maximizing ROI by targeting people with authority and budget."
+      },
+      {
+        "feat_faq_question": "How many keywords can I target?",
+        "feat_faq_answer": "You can target multiple keywords simultaneously, each with up to 50 engagements per day. Combine different keywords with different role filters to create comprehensive targeting strategies across your entire ICP."
+      },
+      {
+        "feat_faq_question": "Can I exclude certain keywords or roles?",
+        "feat_faq_answer": "Yes, GrowReach supports negative keywords and role exclusions. Filter out job seekers, interns, or competitors to focus engagement only on qualified prospects who match your ICP. All targeting remains 100% LinkedIn-compliant."
+      },
+      {
+        "feat_faq_question": "How long does it take to see results?",
+        "feat_faq_answer": "Most users see increased profile views within the first week. Quality inbound leads typically start appearing within 2–3 weeks as you build visibility among decision-makers in your target conversations. Consistent engagement compounds results over time."
+      },
+      {
+        "feat_faq_question": "What makes GrowReach different from basic keyword search tools?",
+        "feat_faq_answer": "Basic tools do string matching — if your keyword appears in a post, it shows up. GrowReach layers semantic understanding (related terms), intent detection (buying signals vs. casual mentions), and author role intelligence on top. The result: 50 high-value engagements per day instead of 500 noisy ones."
+      }
+    ],
+    "feat_show_clone_button": true
+  }
+}

@@ -1,0 +1,306 @@
+{
+    "title": "Creators Targeting",
+    "status": "publish",
+    "slug": "creators-targeting",
+    "template": "page-features.php",
+    "page_category": [
+        9
+    ],
+    "acf": {
+        "feat_hero_title": "Target the Right LinkedIn Creators. Get Leads From Their Audience.",
+        "feat_hero_desc": "Pick LinkedIn creators your ideal customers already follow. GrowReach AI comments on their posts in your voice — so their followers see your name, check your profile, and reach out when they're ready to buy.",
+        "feat_hero_benefits": [
+            {
+                "benefit_text": "No cold outreach. No spam. No bans."
+            },
+            {
+                "benefit_text": "Comments posted in your voice, not bot-speak"
+            },
+            {
+                "benefit_text": "Leads come to you — on autopilot"
+            }
+        ],
+        "feat_hero_btn_text": "Try It Free",
+        "feat_hero_btn_link": "https://growreach.com/login",
+        "feat_hero_media_type": "video",
+        "feat_hero_hero_video": "https://www.youtube.com/watch?v=tU9aRRxF8Jk&t",
+        "feat_capabilities_list": [
+            {
+                "feat_cap_heading": "Pick Creators Your Customers Already Follow",
+                "feat_cap_desc": "Add LinkedIn creators whose audience matches your ideal customer profile. GrowReach helps you filter by industry, audience size, and relevance — so you target only creators that bring you real leads, not just vanity metrics.",
+                "feat_cap_image": 938,
+                "feat_cap_layout": "layout-text-left"
+            },
+            {
+                "feat_cap_heading": "AI Comments in Your Voice — 15 Minutes After They Post",
+                "feat_cap_desc": "GrowReach watches your selected creators 24/7. The moment they post, our AI drops a thoughtful, on-brand comment in your name. Early comments get maximum visibility — LinkedIn shows them first, so your name is always near the top.",
+                "feat_cap_image": 938,
+                "feat_cap_layout": "layout-text-right"
+            },
+            {
+                "feat_cap_heading": "Their Followers See You. They Check Your Profile. They Reach Out.",
+                "feat_cap_desc": "Every comment puts your name in front of a highly engaged, relevant audience. When people read your insights, they click your profile. When they need what you offer, they DM you first — because they already know your name.",
+                "feat_cap_image": 938,
+                "feat_cap_layout": "layout-text-left"
+            },
+            {
+                "feat_cap_heading": "Track Which Creators Drive the Most Leads",
+                "feat_cap_desc": "See exactly which creators are sending you the most profile views and inbound messages. Double down on what's working. Drop what isn't. GrowReach gives you the data to build a targeting strategy that compounds over time.",
+                "feat_cap_image": 938,
+                "feat_cap_layout": "layout-text-right"
+            }
+        ],
+        "feat_show_comparison": true,
+        "feat_comp_engage_heading": "Creator Targeting: GrowReach vs. Doing It Yourself",
+        "feat_comp_engage_subheading": "Most people waste hours manually commenting on creator posts — with no strategy, no consistency, and zero results. Here's what changes when you use GrowReach.",
+        "feat_comp_engage_1_title": "Without GrowReach...",
+        "feat_comp_engage_1_features": [
+            {
+                "status": "neg",
+                "text": "Manually hunting creator posts every day"
+            },
+            {
+                "status": "neg",
+                "text": "Comments that sound generic and get ignored"
+            },
+            {
+                "status": "neg",
+                "text": "Inconsistent presence — you miss posts constantly"
+            },
+            {
+                "status": "neg",
+                "text": "No visibility into which creators actually drive leads"
+            },
+            {
+                "status": "neg",
+                "text": "Hours per week wasted on low-ROI tasks"
+            }
+        ],
+        "feat_comp_engage_2_title": "With GrowReach...",
+        "feat_comp_engage_2_features": [
+            {
+                "status": "pos",
+                "text": "AI monitors your creators 24/7, you never miss a post"
+            },
+            {
+                "status": "pos",
+                "text": "Comments sound like you — thoughtful, relevant, on-brand"
+            },
+            {
+                "status": "pos",
+                "text": "Consistent daily presence that builds authority over time"
+            },
+            {
+                "status": "pos",
+                "text": "Full analytics to track which creators drive the most leads"
+            },
+            {
+                "status": "pos",
+                "text": "Set it once and let inbound leads come to you"
+            }
+        ],
+        "feat_comp_engage_banner_text": "GrowReach users see 3x more inbound DMs within their first 30 days.",
+        "feat_show_results_stats": true,
+        "feat_results_stats_heading": "Creator Targeting That Actually Delivers",
+        "feat_results_stats_subheading": "Real numbers from GrowReach users who turned creator audiences into a steady stream of inbound leads.",
+        "feat_results_stats_items": [
+            {
+                "title": "3x More Inbound DMs",
+                "desc": "Users see 3x more inbound messages within their first 30 days of targeting creators.",
+                "icon": "📈"
+            },
+            {
+                "title": "15-Minute Comment Speed",
+                "desc": "GrowReach comments within 15 minutes of a creator posting — putting you near the top, every time.",
+                "icon": "⚡"
+            },
+            {
+                "title": "0 Accounts Banned",
+                "desc": "Across 1,000+ users, zero LinkedIn accounts have been flagged or banned. Natural timing, human-like behavior.",
+                "icon": "🛡️"
+            },
+            {
+                "title": "50 Creators per Campaign",
+                "desc": "Pro plan users can target up to 50 creators simultaneously — maximum reach, zero extra effort.",
+                "icon": "🎯"
+            }
+        ],
+        "feat_show_keyword_examples": true,
+        "feat_keyword_examples_heading": "See Creator Targeting in Action",
+        "feat_keyword_examples_subheading": "Here's how GrowReach users are using creator targeting to get leads from niche LinkedIn audiences.",
+        "feat_keyword_examples_items": [
+            {
+                "title": "B2B SaaS Founder",
+                "keywords": "#SaaSgrowth #product-ledgrowth #startupscaling",
+                "roles": "VP Sales, Head of Growth, Founder",
+                "result": "Targeted 15 SaaS thought leaders. GrowReach commented daily in their voice. Within 3 weeks, 12 inbound DMs from qualified SaaS buyers.",
+                "theme": "blue"
+            },
+            {
+                "title": "Sales Coach",
+                "keywords": "#salesstrategy #pipeline #outbound",
+                "roles": "Account Executive, Sales Manager, SDR",
+                "result": "Targeted 20 sales influencers. Consistent AI comments built authority. Booked 8 new discovery calls in the first month — all inbound.",
+                "theme": "purple"
+            },
+            {
+                "title": "HR Tech Company",
+                "keywords": "#futureofwork #talentacquisition #employeeengagement",
+                "roles": "CHRO, HR Director, Talent Acquisition Lead",
+                "result": "Targeted 10 HR thought leaders. Comments sparked conversations in the comments. 5 enterprise demo requests in 6 weeks.",
+                "theme": "green"
+            },
+            {
+                "title": "Marketing Consultant",
+                "keywords": "#contentmarketing #demandgeneration #brandbuilding",
+                "roles": "CMO, Marketing Director, Brand Manager",
+                "result": "Targeted 25 marketing creators. GrowReach maintained daily presence. Grew profile views by 180% and closed 3 new retainer clients.",
+                "theme": "orange"
+            }
+        ],
+        "feat_show_roles": true,
+        "feat_roles_heading": "Who Gets the Most from Creator Targeting?",
+        "feat_roles_subheading": "GrowReach Creator Targeting works for anyone who sells to a specific audience on LinkedIn — here are the roles that see the biggest results.",
+        "feat_roles_items": [
+            {
+                "content": "CEO, COO, CFO, CTO, CMO, CRO, CISO, CPO"
+            },
+            {
+                "content": "VP of [Sales/Marketing/Engineering/etc.]"
+            },
+            {
+                "content": "Head of [Revenue/Product/Security/etc.]"
+            },
+            {
+                "content": "Director of [Operations/Strategy/Growth]"
+            },
+            {
+                "content": "President, Managing Director, Partner"
+            },
+            {
+                "content": "Founder, Co-Founder, Owner"
+            }
+        ],
+        "feat_roles_footer_text": "If your ideal customers are on LinkedIn, GrowReach helps you reach them — through the creators they already trust.",
+        "feat_show_target": true,
+        "feat_target_heading": "Which Creators Should You Target?",
+        "feat_target_subheading": "Not all creators are the same. Here's how to pick the ones that bring you the best results.",
+        "feat_target_items": [
+            {
+                "title": "Big Names (100K+)",
+                "value_list": [
+                    {
+                        "label": "Followers",
+                        "text": "100K+ followers"
+                    },
+                    {
+                        "label": "Engagement",
+                        "text": "Lots of eyes, but your comment gets buried fast"
+                    },
+                    {
+                        "label": "Value",
+                        "text": "Good for getting your name out there"
+                    },
+                    {
+                        "label": "When to use",
+                        "text": "When you want broad awareness, not direct leads"
+                    }
+                ],
+                "theme": "purple"
+            },
+            {
+                "title": "Sweet Spot (5K–25K) ⭐",
+                "value_list": [
+                    {
+                        "label": "Followers",
+                        "text": "5K–25K followers"
+                    },
+                    {
+                        "label": "Engagement",
+                        "text": "Great engagement — people actually read comments"
+                    },
+                    {
+                        "label": "Value",
+                        "text": "Best for getting real leads"
+                    },
+                    {
+                        "label": "When to use",
+                        "text": "Your #1 focus. These audiences are engaged and relevant."
+                    }
+                ],
+                "theme": "green"
+            },
+            {
+                "title": "Niche Experts (1K–5K)",
+                "value_list": [
+                    {
+                        "label": "Followers",
+                        "text": "1K–5K followers"
+                    },
+                    {
+                        "label": "Engagement",
+                        "text": "Small but very engaged audience"
+                    },
+                    {
+                        "label": "Value",
+                        "text": "Every follower could be your next customer"
+                    },
+                    {
+                        "label": "When to use",
+                        "text": "When you sell to a specific industry or role"
+                    }
+                ],
+                "theme": "blue"
+            },
+            {
+                "title": "Rising Stars (500–2K)",
+                "value_list": [
+                    {
+                        "label": "Followers",
+                        "text": "500–2K followers"
+                    },
+                    {
+                        "label": "Engagement",
+                        "text": "Growing fast, loyal audience"
+                    },
+                    {
+                        "label": "Value",
+                        "text": "Get in early before they blow up"
+                    },
+                    {
+                        "label": "When to use",
+                        "text": "Long-term play. Early supporters get remembered."
+                    }
+                ],
+                "theme": "orange"
+            }
+        ],
+        "feat_faq_heading": "Common Questions About Creator Targeting",
+        "feat_faq_items": [
+            {
+                "feat_faq_question": "What is creator targeting?",
+                "feat_faq_answer": "You pick LinkedIn creators your ideal customers follow. GrowReach automatically comments on their posts in your voice — so their followers see your name, check your profile, and reach out. It's like showing up at the right events, but on autopilot."
+            },
+            {
+                "feat_faq_question": "How many creators can I target?",
+                "feat_faq_answer": "Starter plan lets you target 20 creators. Pro plan gives you up to 50. We recommend starting with 10–15 creators that are a great fit, then adding more based on what's working."
+            },
+            {
+                "feat_faq_question": "How fast does the AI comment after a creator posts?",
+                "feat_faq_answer": "Within 15 minutes. Early comments get way more visibility — LinkedIn shows them first. GrowReach watches your creators 24/7 and comments right away so you're always near the top."
+            },
+            {
+                "feat_faq_question": "Will creators know I'm using a tool?",
+                "feat_faq_answer": "No. The comments sound like you wrote them — thoughtful, relevant, and on-topic. Creators actually appreciate good comments no matter how they're written. Quality is what matters."
+            },
+            {
+                "feat_faq_question": "Is this safe for my LinkedIn account?",
+                "feat_faq_answer": "100% safe. GrowReach uses natural timing, human-like behavior, and focuses on quality over quantity. Zero accounts have been banned across 1,000+ users. LinkedIn actually rewards good engagement with more visibility."
+            },
+            {
+                "feat_faq_question": "How much does it cost?",
+                "feat_faq_answer": "Starter is $19/month (20 creators) and Pro is $39/month (50 creators). Both include a free trial. No long-term contracts — cancel anytime."
+            }
+        ]
+    }
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML to JSON Formatter</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #1e1e1e;
+            color: #fff;
+            padding: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h1 { color: #5992FF; }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+        .col { display: flex; flex-direction: column; gap: 0.5rem; }
+        textarea {
+            width: 100%;
+            height: 400px;
+            background: #2d2d2d;
+            border: 1px solid #444;
+            color: #a9dc76;
+            padding: 1rem;
+            border-radius: 8px;
+            font-family: monospace;
+            resize: vertical;
+        }
+        button {
+            background: #5992FF;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+        button:hover { background: #4076e0; }
+        .options { margin: 1rem 0; display: flex; gap: 1rem; align-items: center;}
+    </style>
+</head>
+<body>
+    <h1>HTML to JSON Formatter</h1>
+    <p>Paste your raw HTML/CSS from LeadConnector or your editor below, and this will convert it into a valid JSON string that you can safely paste into <code>payload_raw_features.json</code>.</p>
+    
+    <div class="options">
+        <label>
+            <input type="checkbox" id="singleQuotes" checked> 
+            Replace Double Quotes (") with Single Quotes (')
+        </label>
+        <label>
+            <input type="checkbox" id="removeNewlines" checked> 
+            Minify (Remove newlines and extra spaces)
+        </label>
+    </div>
+
+    <div class="grid">
+        <div class="col">
+            <label for="input">Paste Raw HTML Here:</label>
+            <textarea id="input" placeholder='<div class="hero">...</div>'></textarea>
+            <button id="convertBtn">Convert to JSON String</button>
+        </div>
+        <div class="col">
+            <label for="output">Safe JSON String (Copy this):</label>
+            <textarea id="output" readonly placeholder='"<div class=\'hero\'>...</div>"'></textarea>
+            <button id="copyBtn">Copy to Clipboard</button>
+            <span id="copyMsg" style="color: #a9dc76; display: none; margin-top: 0.5rem;">Copied!</span>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('convertBtn').addEventListener('click', () => {
+            let html = document.getElementById('input').value;
+            const singleQuotes = document.getElementById('singleQuotes').checked;
+            const removeNewlines = document.getElementById('removeNewlines').checked;
+
+            if (singleQuotes) {
+                // Replace " with '
+                html = html.replace(/"/g, "'");
+            }
+
+            if (removeNewlines) {
+                // Remove line breaks and extra tabs/spaces
+                html = html.replace(/\n|\r/g, ' ')
+                           .replace(/\s{2,}/g, ' ')
+                           .trim();
+            }
+
+            // stringify to escape characters properly (wraps in " ")
+            const jsonSafeString = JSON.stringify(html);
+            
+            // To make it easy, we just remove the start and end quote from stringify 
+            // if the user just wants the inner content, but having quotes helps them 
+            // paste exactly {"content": "..."}
+            document.getElementById('output').value = jsonSafeString.substring(1, jsonSafeString.length - 1);
+        });
+
+        document.getElementById('copyBtn').addEventListener('click', () => {
+            const output = document.getElementById('output');
+            output.select();
+            document.execCommand('copy');
+            const msg = document.getElementById('copyMsg');
+            msg.style.display = 'inline';
+            setTimeout(() => msg.style.display = 'none', 2000);
+        });
+    </script>
+</body>
+</html>

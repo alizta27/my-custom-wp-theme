@@ -1,0 +1,540 @@
+{
+  "_comment": "Article payload for the GR Post Theme. Send this JSON to your integration endpoint — it handles block conversion automatically. AI fills in article_sections[], the PHP class converts them to WordPress block HTML.",
+  "_converter_file": "class/class-article-section-blocks.php",
+  "_converter_method": "Article_Section_Blocks::build_rest_payload($payload)",
+  "_instructions": {
+    "title": "Article title (h1). Under 60 chars.",
+    "status": "publish | draft | future",
+    "categories": "Array of WordPress category IDs (integers).",
+    "featured_media": "WordPress media attachment ID. Upload via wp/v2/media first.",
+    "meta": "ACF post meta fields. Field names must match exactly.",
+    "article_sections": "Array of article-section blocks. Each object = one section in the article."
+  },
+  "_meta_fields": [
+    {
+      "name": "hero_badge",
+      "label": "Hero Badge",
+      "type": "text",
+      "desc": "Short category label shown as a pill (e.g. 'LinkedIn Strategy')"
+    },
+    {
+      "name": "hero_short_desc",
+      "label": "Short Description",
+      "type": "text",
+      "desc": "One-sentence value proposition shown under the title"
+    },
+    {
+      "name": "post_highlights_title",
+      "label": "Highlights Title",
+      "type": "text",
+      "desc": "Label for the bottom-line box (e.g. 'Bottom Line')"
+    },
+    {
+      "name": "post_highlights_content",
+      "label": "Highlights Content",
+      "type": "text",
+      "desc": "Key takeaway in 1–2 sentences. Supports <strong> bold HTML."
+    },
+    {
+      "name": "faq_enable",
+      "label": "Enable FAQ?",
+      "type": "bool",
+      "desc": "Show or hide the FAQ section"
+    },
+    {
+      "name": "faq_title",
+      "label": "FAQ Title",
+      "type": "text",
+      "desc": "Section heading (default: 'Frequently Asked Questions')"
+    },
+    {
+      "name": "faq_items",
+      "label": "FAQ Items",
+      "type": "array",
+      "desc": "Repeater of question + answer pairs"
+    },
+    {
+      "name": "cta_enable",
+      "label": "Enable CTA?",
+      "type": "bool",
+      "desc": "Show or hide the CTA section"
+    },
+    {
+      "name": "cta_title",
+      "label": "CTA Title",
+      "type": "text",
+      "desc": "Main heading for the call-to-action section"
+    },
+    {
+      "name": "cta_subtitle",
+      "label": "CTA Subtitle",
+      "type": "text",
+      "desc": "Supporting sentence under the CTA title"
+    },
+    {
+      "name": "cta_primary_text",
+      "label": "Primary Button Text",
+      "type": "text",
+      "desc": "Main CTA button label (e.g. 'Start Free Trial')"
+    },
+    {
+      "name": "cta_primary_url",
+      "label": "Primary Button URL",
+      "type": "url",
+      "desc": "URL the primary button links to"
+    },
+    {
+      "name": "cta_secondary_text",
+      "label": "Secondary Button Text",
+      "type": "text",
+      "desc": "Secondary button label (optional)"
+    },
+    {
+      "name": "cta_secondary_url",
+      "label": "Secondary Button URL",
+      "type": "url",
+      "desc": "URL the secondary button links to (optional)"
+    }
+  ],
+  "_patterns": {
+    "TEXT ONLY": "One h2 + one text item. For intros and straightforward explanations.",
+    "TEXT + H3 SUB-SECTIONS": "One h2 with multiple text items, each with its own h3. For multi-point deep-dives.",
+    "TEXT + LIST": "Paragraph followed by a bulleted list. For benefits, scenarios, tips.",
+    "TEXT + IMAGE": "Lead paragraph then a full-width image. To break up text or illustrate a concept.",
+    "TABLE ONLY": "Pure comparison table. For data-heavy sections without a text intro.",
+    "TABLE + IMAGE": "Table then image. Numbers-then-visual pattern for research sections.",
+    "TEXT + TABLE + IMAGE": "Full rich-media section. Paragraph + table + image together.",
+    "STEPS": "Numbered h3 items. For how-to guides and step-by-step processes.",
+    "MULTIPLE IMAGES": "Two images back-to-back. For before/after or grouped screenshots."
+  },
+  "_note_author": "Author info comes from the WP user assigned to the post. Set linkedin and twitter user meta on the user profile.",
+  "_note_related": "Related articles are auto-populated by the template — not set via API.",
+  "_note_seo": "SEO and schema markup handled by RankMath/Yoast.",
+  "title": "LinkedIn Cold Outreach vs Inbound: The Data Tells the Story",
+  "status": "publish",
+  "categories": [
+    3
+  ],
+  "featured_media": 123,
+  "content": "",
+  "meta": {
+    "hero_badge": "LinkedIn Strategy",
+    "hero_short_desc": "Discover why thousands of professionals are shifting from cold outreach to inbound strategy — and why the numbers make it an easy choice.",
+    "post_highlights_title": "Bottom Line",
+    "post_highlights_content": "LinkedIn cold outreach generates a 15–20% acceptance rate and 5–10% reply rate on follow-ups. LinkedIn inbound strategy generates conversations that close at rates <strong>800% better</strong>.",
+    "faq_enable": true,
+    "faq_title": "Frequently Asked Questions",
+    "faq_items": [
+      {
+        "question": "Does LinkedIn cold outreach still work in 2026?",
+        "answer": "Yes, but with significantly reduced effectiveness. Response rates have declined as prospects become more selective and LinkedIn increases enforcement. Inbound strategies now outperform cold outreach by 800% in conversion rates."
+      },
+      {
+        "question": "What is a good response rate for LinkedIn cold outreach?",
+        "answer": "A good response rate for cold outreach is 5–10% on follow-up messages. However, with inbound commenting strategies, response rates jump to 25–45% because prospects are already warm and engaged with your content."
+      },
+      {
+        "question": "How do I generate inbound leads on LinkedIn without cold outreach?",
+        "answer": "Strategic commenting on relevant posts in your niche is the most effective inbound method. Tools like GrowReach automate this process, engaging with content from your target audience and creators, building visibility and credibility while you focus on other work."
+      }
+    ],
+    "cta_enable": true,
+    "cta_title": "Build LinkedIn Pipeline Through Inbound — Not Cold Outreach",
+    "cta_subtitle": "Start generating warm conversations with zero ban risk. Automate strategic commenting and let prospects come to you.",
+    "cta_primary_text": "Start Free Trial",
+    "cta_primary_url": "https://dashboard.growreach.app/start",
+    "cta_secondary_text": "Schedule a Demo",
+    "cta_secondary_url": "https://growreach.app/demo"
+  },
+  "article_sections": [
+    {
+      "_pattern": "TEXT ONLY",
+      "section_heading": "What Is LinkedIn Cold Outreach?",
+      "section_id": "cold-outreach",
+      "content_items": [
+        {
+          "item_type": "text",
+          "text_heading": null,
+          "text_id": null,
+          "text_content": "<p>Cold outreach on LinkedIn is a volume game. At a 15–20% connection request acceptance rate and 5–10% reply rate on follow-up messages, converting 100 outreach attempts into 1–2 qualified conversations is a realistic outcome. Automation tools scale this volume — but also increase LinkedIn account ban risk.</p>"
+        }
+      ]
+    },
+    {
+      "_pattern": "TEXT + H3 SUB-SECTIONS",
+      "section_heading": "Why LinkedIn Cold Outreach Is Getting Harder in 2026",
+      "section_id": "harder",
+      "content_items": [
+        {
+          "item_type": "text",
+          "text_heading": "LinkedIn's Anti-Automation Enforcement Is Increasing",
+          "text_id": "anti-automation",
+          "text_content": "<p>LinkedIn has significantly increased detection and enforcement against automated connection request campaigns. In 2026, users running automated outreach at moderate volume — 20–30 connection requests per day — are experiencing account restrictions at higher rates.</p>"
+        },
+        {
+          "item_type": "text",
+          "text_heading": "Prospect Tolerance for Cold LinkedIn Messages Is Declining",
+          "text_id": "tolerance",
+          "text_content": "<p>LinkedIn users are receiving more cold outreach than ever. The volume of automated connection requests and template-based follow-up messages has conditioned many professionals to ignore or decline most cold LinkedIn outreach immediately.</p>"
+        },
+        {
+          "item_type": "text",
+          "text_heading": "The 95-5 Rule Makes Cold Outreach Structurally Inefficient",
+          "text_id": "95-5-rule",
+          "text_content": "<p>Research consistently shows that only 5% of your ideal prospects are actively in-market at any given time. Cold LinkedIn outreach targets the full prospect list — 95% of whom have no active buying intent.</p>"
+        }
+      ]
+    },
+    {
+      "_pattern": "TEXT + LIST",
+      "section_heading": "When LinkedIn Cold Outreach Still Makes Sense",
+      "section_id": "when-cold",
+      "content_items": [
+        {
+          "item_type": "text",
+          "text_heading": null,
+          "text_id": null,
+          "text_content": "<p>Despite the challenges, there are specific scenarios where cold outreach remains effective:</p><ul><li><strong>Highly targeted, low-volume outreach:</strong> Personalized, researched cold messages to 5–10 specific high-value prospects per week still generate meaningful response rates.</li><li><strong>Post-visibility warm-up:</strong> Cold outreach sent to prospects who have already seen your comments or content is significantly warmer than true cold outreach.</li><li><strong>High-ACV B2B sales:</strong> For enterprise deals where each customer is worth $50,000+, the effort investment in highly personalized cold outreach can have a positive ROI even at low response rates.</li></ul>"
+        }
+      ]
+    },
+    {
+      "_pattern": "TEXT + IMAGE",
+      "section_heading": "What Inbound Engagement Looks Like in Practice",
+      "section_id": "inbound-practice",
+      "content_items": [
+        {
+          "item_type": "text",
+          "text_heading": null,
+          "text_id": null,
+          "text_content": "<p>Strategic commenting means showing up in the conversations your prospects are already having. Rather than interrupting their feed with cold pitches, you join discussions on posts relevant to your niche — positioning yourself as a knowledgeable voice they want to hear from.</p>"
+        },
+        {
+          "item_type": "image",
+          "image": "https://images.unsplash.com/photo-1611944212129-29977ae1398c?w=1200&q=80",
+          "image_alt": "LinkedIn engagement analytics dashboard showing inbound vs outbound performance",
+          "image_caption": "GrowReach analytics: Inbound engagement metrics over 30 days"
+        }
+      ]
+    },
+    {
+      "_pattern": "TABLE ONLY",
+      "section_heading": "LinkedIn Cold Outreach vs Inbound: By the Numbers",
+      "section_id": "comparison",
+      "content_items": [
+        {
+          "item_type": "table",
+          "table_rows": [
+            {
+              "row_items": [
+                {
+                  "item_content": "<strong>Metric</strong>"
+                },
+                {
+                  "item_content": "Cold Outreach"
+                },
+                {
+                  "item_content": "Inbound (Commenting)"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Connection acceptance rate"
+                },
+                {
+                  "item_content": "15–20%"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>40–60% (warm inbound)</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Reply rate on first message"
+                },
+                {
+                  "item_content": "5–10%"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>25–45%</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Close rate relative to cold"
+                },
+                {
+                  "item_content": "Baseline (1x)"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>800% better (8x)</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "LinkedIn account ban risk"
+                },
+                {
+                  "item_content": "<span style='color:#5992ff;font-weight:600;'>Moderate–High</span>"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>Zero (native behavior)</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Time investment per week"
+                },
+                {
+                  "item_content": "3–5 hrs (campaign management)"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>30 min (with GrowReach)</span>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_pattern": "TABLE + IMAGE",
+      "section_heading": "The Data Behind the Shift",
+      "section_id": "data",
+      "content_items": [
+        {
+          "item_type": "table",
+          "table_rows": [
+            {
+              "row_items": [
+                {
+                  "item_content": "<strong>Signal</strong>"
+                },
+                {
+                  "item_content": "Cold Outreach Trend"
+                },
+                {
+                  "item_content": "Inbound Trend"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Response rates (2024 vs 2026)"
+                },
+                {
+                  "item_content": "<span style='color:#5992ff;'>Declining 30–40%</span>"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;'>Growing steadily</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Average connection acceptance"
+                },
+                {
+                  "item_content": "<span style='color:#5992ff;'>18% → 12%</span>"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;'>50%+ (warm prospects)</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Lead-to-close rate"
+                },
+                {
+                  "item_content": "Baseline"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>6–8x higher</span>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_type": "image",
+          "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+          "image_alt": "Analytics dashboard showing LinkedIn engagement growth",
+          "image_caption": "Engagement growth after 90 days of consistent inbound commenting"
+        }
+      ]
+    },
+    {
+      "_pattern": "TEXT + TABLE + IMAGE",
+      "section_heading": "Cold Outreach vs Inbound: Full Comparison",
+      "section_id": "full-comparison",
+      "content_items": [
+        {
+          "item_type": "text",
+          "text_heading": null,
+          "text_id": null,
+          "text_content": "<p>Here's a direct comparison based on real-world data from LinkedIn professionals in 2026. The table below summarizes the key metrics, followed by a screenshot of what engagement looks like in practice.</p>"
+        },
+        {
+          "item_type": "table",
+          "table_rows": [
+            {
+              "row_items": [
+                {
+                  "item_content": "<strong>Metric</strong>"
+                },
+                {
+                  "item_content": "Cold Outreach"
+                },
+                {
+                  "item_content": "Inbound (Commenting)"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Connection acceptance rate"
+                },
+                {
+                  "item_content": "15–20%"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>40–60%</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Reply rate on first message"
+                },
+                {
+                  "item_content": "5–10%"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>25–45%</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Lead quality (self-rated)"
+                },
+                {
+                  "item_content": "Low — cold, low intent"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>High — warm, self-selected</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Close rate relative to cold"
+                },
+                {
+                  "item_content": "Baseline (1x)"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>800% better (8x)</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "LinkedIn account ban risk"
+                },
+                {
+                  "item_content": "<span style='color:#5992ff;font-weight:600;'>Moderate–High</span>"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>Zero</span>"
+                }
+              ]
+            },
+            {
+              "row_items": [
+                {
+                  "item_content": "Time investment per week"
+                },
+                {
+                  "item_content": "3–5 hrs"
+                },
+                {
+                  "item_content": "<span style='color:#3fed6a;font-weight:600;'>30 min (with GrowReach)</span>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item_type": "image",
+          "image": "https://images.unsplash.com/photo-1611944212129-29977ae1398c?w=1200&q=80",
+          "image_alt": "LinkedIn engagement analytics dashboard",
+          "image_caption": "LinkedIn engagement metrics: inbound vs outbound performance trends"
+        }
+      ]
+    },
+    {
+      "_pattern": "STEPS",
+      "section_heading": "Getting Started With LinkedIn Inbound Strategy",
+      "section_id": "getting-started",
+      "content_items": [
+        {
+          "item_type": "text",
+          "text_heading": "Step 1: Identify Your Target Audience",
+          "text_id": "step-1",
+          "text_content": "<p>Before commenting on posts, define who your ideal prospects are. Consider their industry, job title, company size, and pain points. The more specific your targeting, the higher quality your inbound conversations will be.</p>"
+        },
+        {
+          "item_type": "text",
+          "text_heading": "Step 2: Find High-Engagement Posts",
+          "text_id": "step-2",
+          "text_content": "<p>Look for posts in your niche with high engagement — lots of comments, reactions, and views. These are the posts where your ideal prospects are already active and paying attention.</p>"
+        },
+        {
+          "item_type": "text",
+          "text_heading": "Step 3: Leave Value-Driven Comments",
+          "text_id": "step-3",
+          "text_content": "<p>Generic comments like 'Great post!' get ignored. Write comments that add value — share a relevant experience, challenge a point respectfully, or add a tactical insight. This builds credibility and gets noticed.</p>"
+        }
+      ]
+    },
+    {
+      "_pattern": "MULTIPLE IMAGES",
+      "section_heading": "What GrowReach Looks Like in Action",
+      "section_id": "in-action",
+      "content_items": [
+        {
+          "item_type": "image",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80",
+          "image_alt": "GrowReach dashboard showing active commenting campaigns",
+          "image_caption": "Campaign overview — see all active engagements at a glance"
+        },
+        {
+          "item_type": "image",
+          "image": "https://images.unsplash.com/photo-1611944212129-29977ae1398c?w=1200&q=80",
+          "image_alt": "GrowReach analytics showing reply notifications",
+          "image_caption": "Inbound reply notifications from prospects who discovered you through commenting"
+        }
+      ]
+    }
+  ]
+}
